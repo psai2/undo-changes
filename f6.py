@@ -1,0 +1,1 @@
+print("this f6 file added in main")
